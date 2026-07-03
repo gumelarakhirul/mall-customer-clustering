@@ -129,4 +129,4 @@ Project menghasilkan segmentasi pelanggan menjadi **5 cluster utama** menggunaka
 
 ## 👨‍💻 Author
 
-Farrel Sidiq
+Gumelar Akhirul Ramadhan
