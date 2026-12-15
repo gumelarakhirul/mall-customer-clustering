@@ -1,3 +1,20 @@
+# Mall Customer Segmentation
+
+Customer segmentation notebooks comparing clustering methods with elbow and silhouette analysis.
+
+## Start here
+
+[Open `Clustering_Individu.ipynb`](Clustering_Individu.ipynb)
+
+Start with [Mall_Customers.csv](Mall_Customers.csv). Compare the cluster count suggested by the elbow plot with the silhouette scores, then check the [second notebook](Clustering_Percobaan.ipynb).
+
+## Notebook setup
+
+Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+
+<details>
+<summary>Original project documentation</summary>
+
 # Mall Customer Clustering
 
 ## 📖 Deskripsi
@@ -130,3 +147,5 @@ Project menghasilkan segmentasi pelanggan menjadi **5 cluster utama** menggunaka
 ## 👨‍💻 Author
 
 Gumelar Akhirul Ramadhan
+
+</details>
