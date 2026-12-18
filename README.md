@@ -8,9 +8,18 @@ Customer segmentation notebooks comparing clustering methods with elbow and silh
 
 Start with [Mall_Customers.csv](Mall_Customers.csv). Compare the cluster count suggested by the elbow plot with the silhouette scores, then check the [second notebook](Clustering_Percobaan.ipynb).
 
-## Notebook setup
+## Run locally
 
-Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+Use a fresh Python environment. Run these commands in a terminal, then select the same Python environment as the notebook kernel.
+
+```sh
+git clone https://github.com/gumelarakhirul/mall-customer-clustering.git
+cd mall-customer-clustering
+python -m pip install jupyterlab numpy pandas matplotlib scikit-learn scipy
+python -m jupyterlab Clustering_Individu.ipynb
+```
+
+Both notebooks read `Mall_Customers.csv` from the working directory. The file has 200 customers. Its original column name is `Genre`. Keep the header intact when replacing the file. Open `Clustering_Percobaan.ipynb` in the same JupyterLab session to compare methods.
 
 <details>
 <summary>Original project documentation</summary>
@@ -115,7 +124,7 @@ Berdasarkan hasil evaluasi:
 1. Clone repository
 
 ```bash
-git clone https://github.com/username/mall-customer-clustering.git
+git clone https://github.com/gumelarakhirul/mall-customer-clustering.git
 ```
 
 2. Masuk ke folder project
@@ -127,13 +136,13 @@ cd mall-customer-clustering
 3. Install dependency
 
 ```bash
-pip install -r requirements.txt
+python -m pip install numpy pandas matplotlib scikit-learn scipy
 ```
 
 4. Jalankan notebook
 
 ```text
-ML_M11_Clustering.ipynb
+Clustering_Individu.ipynb
 ```
 
 ---
